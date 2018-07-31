@@ -1,0 +1,1 @@
+Documentation is a work-in-progress, and currently lives over  https://kalamuna.atlassian.net/wiki/spaces/KALA/pages/592674817/Creating+a+new+D8+project+with+drupal-project+CircleCI+and+Pantheon
